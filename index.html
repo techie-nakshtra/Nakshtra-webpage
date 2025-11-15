@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Nakshtra Singh — Portfolio</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#071017;
+  --card:#0f1720;
+  --muted:#9aa7b0;
+  --accent:#4da6ff;
+}
+
+html { scroll-behavior:smooth; }
+*{margin:0; padding:0; box-sizing:border-box;}
+
+body{
+  background:var(--bg);
+  color:#e6eef3;
+  font-family:'Poppins', sans-serif;
+  font-size:18px;
+  line-height:1.75;
+}
+
+
+nav{
+  width:100%;
+  position:fixed;
+  top:0;
+  left:0;
+  background:#0b141b;
+  border-bottom:1px solid #16232c;
+  z-index:1000;
+}
+.nav-container{
+  max-width:1100px;
+  margin:auto;
+  padding:18px 25px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.nav-left{
+  font-size:24px;
+  font-weight:700;
+  color:white;
+}
+.nav-right a{
+  margin-left:25px;
+  color:var(--muted);
+  text-decoration:none;
+  font-size:17px;
+  transition:.2s;
+}
+.nav-right a:hover{
+  color:white;
+}
+
+main{
+  max-width:1100px;
+  margin:auto;
+  padding:120px 20px 30px;
+}
+
+section{
+  margin-top:80px;
+}
+h2{
+  font-size:32px;
+  margin-bottom:18px;
+  display:flex;
+  gap:12px;
+  align-items:center;
+  font-weight:600;
+}
+h2 i{
+  font-size:28px;
+}
+
+.card{
+  background:var(--card);
+  padding:32px;
+  border-radius:16px;
+  border:1px solid #1f2a33;
+  margin-top:25px;
+}
+
+.profile-img{
+  width:180px;
+  height:180px;
+  border-radius:14px;
+  object-fit:cover;
+  margin-bottom:12px;
+}
+
+.social-btn{
+  padding:12px 20px;
+  border-radius:12px;
+  background:#0d1a22;
+  color:#d5e2eb;
+  text-decoration:none;
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-size:16px;
+  border:1px solid #1e2b33;
+  transition:0.25s;
+}
+.social-btn:hover{
+  transform:translateY(-3px);
+  background:#12222c;
+  color:white;
+  box-shadow:0 0 15px rgba(77,166,255,0.35);
+}
+
+ul{
+  list-style:none;
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+}
+li{
+  background:#102028;
+  padding:10px 14px;
+  border-radius:10px;
+  font-size:16px;
+  color:#b8c6cf;
+  font-weight:600;
+}
+
+
+.project-title{
+  font-weight:700;
+  font-size:20px;
+  margin-bottom:6px;
+}
+
+a.email-link{
+  color:var(--accent);
+  text-decoration:none;
+  font-size:18px;
+}
+
+footer{
+  text-align:center;
+  color:var(--muted);
+  padding:40px 0;
+  font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="nav-container">
+    <div class="nav-left">Nakshtra</div>
+    <div class="nav-right">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+<section id="home">
+  <div class="card" style="text-align:center; display:flex; flex-direction:column; align-items:center;">
+    
+<img height="300" width="300" src="profile.jpg" alt="profile pic">
+    <h2 style="font-size:34px; margin-top:10px;">Nakshtra Singh</h2>
+
+    <p style="font-size:20px; color:#b8c6cf; margin-top:8px;">
+      1st Year • B.Tech CSE • DTU
+    </p>
+
+    <div style="margin-top:22px; display:flex; justify-content:center; gap:20px;">
+      <a class="social-btn" href="https://github.com/techie-nakshtra">
+        <i class="fa-brands fa-github"></i> GitHub
+      </a>
+      <a class="social-btn" href="https://www.linkedin.com/in/nakshtra025">
+        <i class="fa-brands fa-linkedin"></i> LinkedIn
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section id="about">
+<h2><i class="fa-solid fa-user"></i> About Me</h2>
+<div class="card">
+<p style="font-size:19px;">
+I am Nakshtra from Varanasi, Uttar Pradesh, currently pursuing B.Tech in Computer Science and Engineering at DTU.
+I have a deep interest in technology, how computers work internally, and how modern systems are designed.
+I am passionate about Artificial Intelligence and Machine Learning and love understanding how neural networks, automation and intelligent systems work.
+I also enjoy Linux, programming, problem solving and exploring how things function behind the scenes.
+I stay curious and love learning, building and experimenting with new technologies.
+</p>
+</div>
+</section>
+
+<section id="skills">
+<h2><i class="fa-solid fa-bolt"></i> Skills</h2>
+<div class="card">
+<ul>
+  <li>Python</li>
+  <li>C (Basic)</li>
+  <li>C++</li>
+  <li>Linux</li>
+  <li>HTML</li>
+  <li>CSS</li>
+  <li>Web Development</li>
+  <li>Problem Solving</li>
+</ul>
+</div>
+</section>
+
+<section id="projects">
+<h2><i class="fa-solid fa-diagram-project"></i> Projects</h2>
+<div class="card">
+  <div class="project-title">Basic Calculator</div>
+  <p style="font-size:18px;">A simple calculator built in C performing arithmetic operations through user input.</p>
+</div>
+</section>
+
+<section id="contact">
+<h2><i class="fa-solid fa-address-card"></i> Contact</h2>
+<div class="card">
+<p>Email:
+<a class="email-link" href="mailto:nakshtrasingh8@gmail.com">nakshtrasingh8@gmail.com</a>
+</p>
+
+<div style="margin-top:18px; display:flex; gap:15px; flex-wrap:wrap;">
+  <a class="social-btn" href="https://github.com/techie-nakshtra"><i class="fa-brands fa-github"></i> GitHub</a>
+  <a class="social-btn" href="https://www.linkedin.com/in/nakshtra025"><i class="fa-brands fa-linkedin"></i> LinkedIn</a>
+  <a class="social-btn" href="mailto:nakshtrasingh8@gmail.com"><i class="fa-solid fa-envelope"></i> Email</a>
+</div>
+
+</div>
+</section>
+
+<footer>
+© 2025 Nakshtra Singh
+</footer>
+
+</main>
+
+</body>
+</html>
